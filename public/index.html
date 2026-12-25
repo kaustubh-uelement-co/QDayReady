@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QDayReady magazine</title>
+<meta name="claude:search" content="An online magazine and blog about quantum risk, Q-Day and post-quantum cryptography, with a built-in editorial console. Readers browse sections, read articles, comment, join, subscribe and send contact or feedback forms. Editors write and schedule posts, moderate comments and manage members, messages, newsletter issues and media. Magazine layout with a midnight blue cover, bold serif headlines and drawn quantum illustrations. Also known as a blog portal, publication site or CMS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Onest:wght@400;500;600;700&family=Reddit+Sans:wght@500;700&display=swap">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<div id="site">
+  <div id="notice" hidden></div>
+  <header class="mast">
+    <div class="wrap mast-top">
+      <span id="edition"></span>
+      <nav aria-label="Account" id="acct"></nav>
+    </div>
+    <div class="wrap mast-name"><a href="#home" aria-label="QDayReady home">QDayReady</a></div>
+    <p class="wrap mast-tag" id="tagline">Quantum information, ideas, insights and impact</p>
+    <nav class="wrap sections" aria-label="Sections" id="nav"></nav>
+  </header>
+  <main id="view" tabindex="-1">
+    <div class="wrap opening"><p>Opening the latest edition…</p></div>
+  </main>
+  <footer id="foot"></footer>
+</div>
+<div id="console" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/js/lib.js"></script>
+<script src="/js/art.js"></script>
+<script src="/js/store.js"></script>
+<script src="/js/site.js"></script>
+<script src="/js/console.js"></script>
+<script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,566 @@
+{
+ "articles": {
+  "the-lock-is-the-same-the-drill-got-smaller": {
+   "placement": "lead",
+   "author": "QDayReady Desk",
+   "allowComments": true,
+   "title": "The lock is the same. The drill got smaller.",
+   "standfirst": "In 2019, breaking RSA-2048 was thought to need 20 million physical qubits. This year’s papers talk about tens of thousands. No such machine exists, but the target is moving towards the engineers.",
+   "section": "threats",
+   "kind": "Article",
+   "tags": [
+    "Shor’s algorithm",
+    "RSA-2048",
+    "Q-Day"
+   ],
+   "body": "For most of the past decade there was a comfortable answer to the question of when a Quantum Computer would break RSA. It would need about 20 million physical qubits, and the best machines had fewer than a hundred. The gap was so wide that planning could wait.\n\nThe gap has been closing from the other side. The machines have improved, but the larger change is on paper: researchers keep finding cheaper ways to run the same attack.\n\n{{qubits}}\n\n## What changed this year\n\nIn March, a team including John Preskill and Manuel Endres argued that Shor’s algorithm could run at cryptographically relevant scale on as few as 10,000 reconfigurable neutral atoms. Slower, but far smaller. The same paper notes that arrays of more than 6,000 trapped atoms have already been demonstrated, though trapping atoms is a long way from computing with them.\n\nIn October, the French company Alice & Bob put the bill for RSA-2048 at 22,593 of its cat qubits and a little over three days. On 17 December its researchers, with the CISPA Helmholtz Center, trimmed the number of error-corrected logical qubits as well, from 1,432 to 1,388.\n\n>> The attack is no longer waiting for a machine a thousand times bigger. It is waiting for one that works well enough, for long enough.\n\n## What has not changed\n\nNone of these are demonstrations. Each estimate rests on assumptions about error rates, on hardware that behaves the same at scale, and on days of uninterrupted, corrected operation. Several come from companies that sell the hardware. The bars above also compare different kinds of qubit, so they should not be read as a countdown.\n\n## What to do with it\n\nA falling estimate does not give you a date. It removes an excuse. If your plan depends on Q-Day being comfortably far off, the evidence for that is weaker than it was a year ago. The work that helps under every scenario is the same: find your public-key cryptography, rank it by how long the data must stay secret, and start with the systems that take longest to change.\n\n### Sources\n\n- [Cain and others, Shor’s algorithm with 10,000 reconfigurable atomic qubits](https://arxiv.org/abs/2603.28627)\n- [Alice & Bob on 22,593 cat qubits, The Quantum Insider](https://thequantuminsider.com/2026/10/29/alice-bob-22593-qubits-break-rsa-2048/)\n- [The Shor Cuts paper, analysed by PostQuantum](https://postquantum.com/security-pqc/alice-bob-shor-cuts-rsa/)",
+   "cover": {
+    "art": "fridge",
+    "ink": "ink",
+    "seed": 0
+   },
+   "status": "published",
+   "publishedAt": "2026-12-25T13:00:00.000Z",
+   "updatedAt": "2026-12-25T13:00:00.000Z"
+  },
+  "stolen-today-read-later": {
+   "placement": "pick",
+   "author": "QDayReady Desk",
+   "allowComments": true,
+   "title": "Stolen today, read later",
+   "standfirst": "Harvest now, decrypt later needs no Quantum Computer to begin. It needs a copy of your traffic and somewhere to keep it.",
+   "section": "threats",
+   "kind": "Article",
+   "tags": [
+    "Harvest now, decrypt later",
+    "Data lifetime"
+   ],
+   "body": "Most security incidents have a moment: the alert, the ransom note, the leak. Harvest now, decrypt later has none. An attacker copies encrypted data as it passes, stores it, and waits for a machine that can open it. Nothing breaks, and nobody calls.\n\n## Who should worry first\n\nThe test is how long the data stays valuable. A one-time passcode is worthless in a minute. A patient’s genome, a defence design, an identity number or a thirty-year loan file is not. If the secret will still matter when Q-Day arrives, it is already exposed to anyone recording it now.\n\n{{mosca}}\n\n## Is anyone doing it?\n\nLarge-scale collection is well documented. In August 2025 the FBI said the group known as Salt Typhoon had reached organisations in more than 80 countries, and that it had notified at least 600 organisations of the group’s interest. What has not been shown in public is that the group is storing encrypted traffic for a quantum future. It would be a reasonable thing for a patient state actor to do, and very hard to detect. That is an argument for caution, not a proven fact.\n\n!! **A useful rule.** Do not ask whether your data has been harvested. You will not find out. Ask which data would still hurt you if it were read in ten years, and move that behind quantum-safe key exchange first.\n\n## Why key exchange comes before signatures\n\nEncryption protects the past as well as the present, so a recorded session can be opened later. A signature mostly matters at the moment it is checked: a forged one next decade does not undo a login made today. That is why most migrations start with how keys are agreed, and move to certificates and signatures next. Long-lived signatures, on firmware or legal documents, are the exception.\n\n### Sources\n\n- [FBI on Salt Typhoon’s reach, Nextgov](https://www.nextgov.com/cybersecurity/2025/08/salt-typhoon-hackers-targeted-over-80-countries-fbi-says/407719/)",
+   "cover": {
+    "art": "orbit",
+    "ink": "red",
+    "seed": 7
+   },
+   "status": "published",
+   "publishedAt": "2026-12-25T12:59:00.000Z",
+   "updatedAt": "2026-12-25T12:59:00.000Z"
+  },
+  "india-puts-dates-on-the-calendar": {
+   "placement": "pick",
+   "author": "QDayReady Desk",
+   "allowComments": true,
+   "title": "India puts dates on the calendar",
+   "standfirst": "The national task force wants critical infrastructure quantum-resilient by 2029 and enterprises across the line by 2033. The first milestone is next year.",
+   "section": "policy",
+   "kind": "Article",
+   "tags": [
+    "India",
+    "National Quantum Mission",
+    "Deadlines"
+   ],
+   "body": "India’s Department of Science and Technology published its task force report on a quantum-safe ecosystem in February 2026 and a fuller edition in May. Behind the committee language is something the subject had lacked here: dates.\n\n## The timetable\n\n- **By 2027:** foundations in place for critical information infrastructure.\n- **By 2028:** foundations in place for other enterprises, and high-priority critical systems migrated.\n- **By 2029:** quantum resiliency across critical information infrastructure.\n- **By 2033:** post-quantum cryptography adopted across enterprises.\n\nBanking and finance, telecom, power and government communications sit in the first group. For them, 2027 is the next budget, not the next strategy cycle.\n\n>> For critical infrastructure, 2027 is the next budget, not the next strategy cycle.\n\n## What the report asks for\n\nThe task force recommends that organisations take an inventory of the cryptography they use, design systems so algorithms can be swapped, and write quantum-safe requirements into procurement early. It also proposes a four-level certification scheme, from basic products to critical infrastructure, and national testing capacity to support it.\n\n## How to read it\n\nThese are recommendations, and sector regulators will turn them into rules at their own pace. Commentators have called the timetable ambitious. Both points are fair, and neither is a reason to wait. A buyer who asks every vendor today for a cryptographic bill of materials and a migration date will be ahead under any version of the final rules.\n\n### Sources\n\n- [Department of Science and Technology, Quantum Safe Ecosystem in India](https://dst.gov.in/quantum-safe-ecosystem-in-india)\n- [PQShield’s summary of the milestones](https://pqshield.com/?p=10381)\n- [Observer Research Foundation’s critique](https://www.orfonline.org/expert-speak/india-s-post-quantum-cryptography-migration-roadmap)",
+   "cover": {
+    "art": "clock",
+    "ink": "cream",
+    "seed": 14
+   },
+   "status": "published",
+   "publishedAt": "2026-12-25T12:58:00.000Z",
+   "updatedAt": "2026-12-25T12:58:00.000Z"
+  },
+  "your-first-two-years": {
+   "placement": "pick",
+   "author": "QDayReady Desk",
+   "allowComments": true,
+   "title": "Ninety days to start, two years to show for it",
+   "standfirst": "A migration plan that fits on one page, built around the question most organisations cannot answer: where is our cryptography?",
+   "section": "ready",
+   "kind": "Article",
+   "tags": [
+    "Migration",
+    "Cryptographic inventory",
+    "Planning"
+   ],
+   "body": "Post-quantum migration has a reputation as a decade-long programme. Parts of it are. The beginning is not, and the beginning is where most organisations are stuck.\n\n## Days 0 to 90: mobilise\n\nName one accountable executive. Agree the scope. Write down which data must stay secret beyond 2035. Tell the board in one page what is at stake and what you do not yet know.\n\n## Months 3 to 6: discover\n\nBuild the inventory. For every system, record where cryptography is used, which algorithms, what data it protects, who owns it, and what makes it hard to change. Start with what faces the internet, then core applications, then vendors.\n\n## Months 6 to 12: assess and plan\n\nRank systems by two things: how long the data must stay secret, and how long the system takes to change. Long on both goes first. Fold the work into upgrades already in the budget wherever you can.\n\n## Months 12 to 24: pilot and move\n\nRun hybrid key exchange, which pairs a classical algorithm with a post-quantum one, on a real but contained service. Measure handshake size, latency and what breaks. Then widen it.\n\n## Always: govern\n\nPut post-quantum support in every contract and renewal. Track how much of the estate is covered. Rehearse swapping an algorithm, because this will not be the last time you do it.\n\n!! **Discovery before procurement.** Buying a quantum-safe product before you have the inventory is buying a lock before you have counted the doors.\n\n### Sources\n\n- The phases follow the action agenda in our [Quantum Risk Readiness Survey report](https://www.qdayready.com/_files/ugd/d42c67_13b80b5119b34369b60e7d78ce0eb2f0.pdf).\n- [NIST NCCoE, Migration to Post-Quantum Cryptography](https://www.nccoe.nist.gov/crypto-agility-considerations-migrating-post-quantum-cryptographic-algorithms)",
+   "cover": {
+    "art": "key",
+    "ink": "teal",
+    "seed": 21
+   },
+   "status": "published",
+   "publishedAt": "2026-12-25T12:57:00.000Z",
+   "updatedAt": "2026-12-25T12:57:00.000Z"
+  },
+  "everyone-knows-the-word": {
+   "placement": "pick",
+   "author": "QDayReady Desk",
+   "allowComments": true,
+   "title": "Everyone knows the word. Few have the list.",
+   "standfirst": "India’s first Quantum Risk Readiness Survey finds concern running well ahead of action, and the biggest gap in the least glamorous place.",
+   "section": "research",
+   "kind": "Article",
+   "tags": [
+    "Survey",
+    "Cryptographic inventory",
+    "India"
+   ],
+   "body": "Ask security and business leaders about Q-Day and most will know what you mean. Ask them for a list of every place their organisation uses RSA and the room goes quiet.\n\nThat is the shape of the results in India’s first Quantum Risk Readiness Survey, which QDayReady published in November 2026.\n\n{{survey}}\n\n## Urgency outruns concern\n\nRespondents put their concern at 71.84 out of 100, and the urgency of starting now at 77.45. People who are not sure how bad it will be are still fairly sure they should have begun.\n\nStrategy lags both. Just under half are planning, 31 per cent have a strategy, and 22 per cent say they are not prepared at all.\n\n## The missing list\n\nOnly 13 per cent have a complete cryptographic inventory. Another 41 per cent have a partial one, and 28 per cent have none. This is the finding that matters most, because nothing else can be done well without it. You cannot rank, budget for or replace what you have not found.\n\n>> You cannot rank, budget for or replace what you have not found.\n\n## People, too\n\nThirty-eight per cent report no training on the subject, and 19 per cent report extensive training. Knowledge appears to sit with a few specialists.\n\n## How far to trust it\n\nThe survey had 32 responses to most questions, and technology and telecom firms were the largest group. It was descriptive, not an audit, and answers were self-reported. Treat it as a well-aimed torch, not a census.\n\n[Read the full report as a PDF](https://www.qdayready.com/_files/ugd/d42c67_13b80b5119b34369b60e7d78ce0eb2f0.pdf)",
+   "cover": {
+    "art": "bars",
+    "ink": "pale",
+    "seed": 28
+   },
+   "status": "published",
+   "publishedAt": "2026-12-25T12:56:00.000Z",
+   "updatedAt": "2026-12-25T12:56:00.000Z"
+  },
+  "five-names-worth-learning": {
+   "placement": "pick",
+   "author": "QDayReady Desk",
+   "allowComments": true,
+   "title": "Five names worth learning before your next vendor call",
+   "standfirst": "ML-KEM, ML-DSA, SLH-DSA, FN-DSA and HQC. What each one does, and which one you will meet first.",
+   "section": "policy",
+   "kind": "Explainer",
+   "tags": [
+    "NIST",
+    "ML-KEM",
+    "Standards"
+   ],
+   "body": "Post-quantum cryptography is ordinary software that runs on ordinary computers. What is new is the mathematics underneath, chosen because nobody knows how to attack it efficiently, with or without a quantum machine.\n\n## The first three\n\nIn August 2024 the US standards body NIST finalised three.\n\n- **ML-KEM (FIPS 203)** agrees a secret key between two parties. It replaces the job done today by RSA and elliptic-curve key exchange. This is the one you will meet first.\n- **ML-DSA (FIPS 204)** signs things: certificates, documents, software.\n- **SLH-DSA (FIPS 205)** also signs, using only hash functions. It is bulkier and slower, and valued because its security rests on older, simpler ideas.\n\n## The next two\n\n- **FN-DSA**, based on the Falcon scheme, offers smaller signatures and is harder to implement safely. NIST selected it for a further standard.\n- **HQC** was chosen in March 2025 as a backup to ML-KEM. It rests on error-correcting codes and not on lattices, so a surprise in one family would not take down both.\n\n## What to ask a vendor\n\n1. Which of these do you support, in which version, and is it on by default?\n2. Do you run them in hybrid mode with a classical algorithm?\n3. If one had to be replaced, could you change it by configuration, or would it take a new release?\n\nThe third answer tells you the most.\n\n### Sources\n\n- [NIST Post-Quantum Cryptography project](https://csrc.nist.gov/projects/post-quantum-cryptography)",
+   "cover": {
+    "art": "lattice",
+    "ink": "ink",
+    "seed": 35
+   },
+   "status": "published",
+   "publishedAt": "2026-12-25T12:55:00.000Z",
+   "updatedAt": "2026-12-25T12:55:00.000Z"
+  },
+  "when-quantum-meets-ai": {
+   "placement": "pick",
+   "author": "QDayReady Desk",
+   "allowComments": true,
+   "title": "When quantum meets AI, watch the plumbing",
+   "standfirst": "AI is already helping to build better Quantum Computers. The reverse is mostly a promise.",
+   "section": "ai",
+   "kind": "Article",
+   "tags": [
+    "Artificial intelligence",
+    "Error correction"
+   ],
+   "body": "Put two of the decade’s biggest technologies in one sentence and the claims grow quickly. It helps to split the subject by direction.\n\n## AI for quantum: happening now\n\nQuantum hardware is noisy and fiddly, and that suits machine learning. Models help to calibrate devices, decode errors as they occur, and search for shorter circuits. This is quiet, unglamorous work, and it affects the Q-Day timeline because better error correction means fewer qubits.\n\n## Quantum for AI: be patient\n\nThe hope is that quantum machines will speed up training, optimisation or sampling. There are interesting results on small or specially built problems. There is no broad, demonstrated speed-up for the models people use every day, and loading large classical datasets into a quantum machine is a serious bottleneck of its own.\n\n>> Ask which direction the claim runs. Then ask what it was compared with.\n\n## AI for attackers: also now\n\nThe more immediate meeting point is security. AI tools shorten the time from a published flaw to a working exploit. That does not break encryption, but it makes stealing encrypted data easier, and stolen data is what harvest now, decrypt later feeds on.\n\n## Reading the next headline\n\nWhen a story says a quantum system solved in minutes what would take a supercomputer millions of years, look for three things: the name of the problem, the paper, and the best classical method it was compared with. If any is missing, enjoy the story and leave it out of the business case.\n\n### Further reading\n\n- [QdayReady newsletter, volume 9, on quantum and AI](https://www.qdayready.com/_files/ugd/d42c67_668bf7bb49d442f9b21f8ff59538a760.pdf)\n- [Quantum Economic Development Consortium](https://quantumconsortium.org/)",
+   "cover": {
+    "art": "wave",
+    "ink": "ink",
+    "seed": 42
+   },
+   "status": "published",
+   "publishedAt": "2026-12-25T12:54:00.000Z",
+   "updatedAt": "2026-12-25T12:54:00.000Z"
+  },
+  "eight-pilots-read-carefully": {
+   "placement": "pick",
+   "author": "QDayReady Desk",
+   "allowComments": true,
+   "title": "Eight pilots, read with a pencil",
+   "standfirst": "Banks, airlines, drug makers and retailers are all testing quantum methods. What have they shown so far?",
+   "section": "industry",
+   "kind": "Article",
+   "tags": [
+    "Use cases",
+    "Optimisation",
+    "Finance"
+   ],
+   "body": "Volume 7 of the QdayReady newsletter collected use cases from across industry. They are worth a second look, with a pencil for the margins.\n\n## The list\n\n- **JPMorgan Chase and D-Wave:** portfolio optimisation.\n- **DHL and Terra Quantum:** last-mile delivery routes.\n- **Airbus:** simulating composite materials.\n- **Roche and Quantum Motion:** molecular simulation for Alzheimer’s research.\n- **Walmart:** seasonal demand forecasting.\n- **Quantum Brilliance and Genomics England:** DNA sequence matching.\n- **ICICI Bank and Fortytwo Labs:** quantum-resistant digital identity.\n- **MeitY and QNu Labs:** quantum key distribution pilots in India.\n\n## Three kinds of project\n\nThe last two are about security, and use products you can buy. They are the nearest to everyday value. The optimisation projects mostly use annealers or quantum-inspired software, where the honest question is whether a well-tuned classical solver would do as well. The simulation projects aim at what Quantum Computers should eventually do best, and are the furthest from production.\n\n## Questions for the margin\n\n1. Was it run on quantum hardware, or on classical hardware with quantum-inspired methods?\n2. What was the baseline, and who tuned it?\n3. Is there a paper, or only a press release?\n4. Is it still running?\n\nSeveral figures quoted for these projects come from company announcements, so we have left the percentages out until we can trace them to a published result.\n\n### Source\n\n- [QdayReady newsletter, volume 7](https://www.qdayready.com/_files/ugd/d42c67_fa1b27cf2efc48cfb923df174550e0b4.pdf)",
+   "cover": {
+    "art": "circuit",
+    "ink": "teal",
+    "seed": 49
+   },
+   "status": "published",
+   "publishedAt": "2026-12-25T12:53:00.000Z",
+   "updatedAt": "2026-12-25T12:53:00.000Z"
+  },
+  "what-q-day-is-and-isnt": {
+   "placement": "",
+   "author": "QDayReady Desk",
+   "allowComments": true,
+   "title": "What Q-Day is, and what it isn’t",
+   "standfirst": "It is the day a Quantum Computer can break the public-key encryption we rely on. It will probably not be announced.",
+   "section": "primer",
+   "kind": "Explainer",
+   "tags": [
+    "Q-Day",
+    "Basics"
+   ],
+   "body": "Q-Day is shorthand for the moment a Quantum Computer becomes powerful and reliable enough to break the public-key cryptography in wide use, chiefly RSA and elliptic curves.\n\n## What would break\n\nPublic-key cryptography does two jobs. It lets strangers agree on a secret key, and it proves identity through signatures. Web connections, VPNs, banking apps, software updates and digital identity all depend on it.\n\n## What would not\n\nSymmetric encryption such as AES would survive, with larger keys for comfort. Passwords, backups and firewalls would not suddenly fail. The internet would not switch off.\n\n## Will we know?\n\nPossibly not. A company might publish the result. A government might not. The honest way to treat Q-Day is as a date you will learn about late.\n\n>> Treat Q-Day as a date you will learn about late.\n\n## So when?\n\nEstimates run from around 2030 to several decades away. The spread is real, and it is not a reason for delay, because the date that matters is earlier: Q-Day minus the time your migration takes, minus the years your data must stay secret.",
+   "cover": {
+    "art": "fringe",
+    "ink": "red",
+    "seed": 56
+   },
+   "status": "published",
+   "publishedAt": "2026-12-25T12:52:00.000Z",
+   "updatedAt": "2026-12-25T12:52:00.000Z"
+  },
+  "a-qubit-is-not-a-faster-bit": {
+   "placement": "",
+   "author": "QDayReady Desk",
+   "allowComments": true,
+   "title": "A qubit is not a faster bit",
+   "standfirst": "Superposition, entanglement and interference, without the myth that Quantum Computers try every answer at once.",
+   "section": "primer",
+   "kind": "Explainer",
+   "tags": [
+    "Qubits",
+    "Basics"
+   ],
+   "body": "A bit is a switch, on or off. A qubit is better pictured as an arrow that can point anywhere on a sphere. Straight up is 0, straight down is 1, and every other direction is a blend of the two.\n\n## Superposition\n\nThat blend is superposition. It is tempting to say the qubit is both at once and so the machine tries every answer together. The catch is measurement: look at the qubit and you get a plain 0 or 1, and the blend is gone.\n\n## Entanglement\n\nQubits can share a state, so that measuring one tells you something about the other however far apart they are. It cannot be used to send a message faster than light. It does let a group of qubits hold patterns no set of ordinary bits could describe efficiently.\n\n## Interference\n\nThis is where the work gets done. A quantum algorithm steers the blend so that paths to wrong answers cancel out and paths to right ones add up, like ripples meeting on a pond. Then it measures.\n\n>> The skill is in making the wrong answers cancel.\n\n## Why so few algorithms\n\nWe only know how to arrange that cancellation for certain problems. Factoring large numbers is one, which is bad luck for RSA. Most everyday computing is not, which is why nobody will be running a spreadsheet on one.\n\n## Why so many qubits\n\nReal qubits are fragile and pick up errors constantly. Error correction spreads one dependable logical qubit across many physical ones. When you read about thousands of qubits, ask which kind.",
+   "cover": {
+    "art": "bloch",
+    "ink": "pale",
+    "seed": 63
+   },
+   "status": "published",
+   "publishedAt": "2026-12-25T12:51:00.000Z",
+   "updatedAt": "2026-12-25T12:51:00.000Z"
+  },
+  "shor-grover-and-the-size-of-the-problem": {
+   "placement": "",
+   "author": "QDayReady Desk",
+   "allowComments": true,
+   "title": "Shor, Grover and why one matters more",
+   "standfirst": "Two algorithms from the 1990s define the quantum threat. They are not equally dangerous.",
+   "section": "primer",
+   "kind": "Explainer",
+   "tags": [
+    "Shor’s algorithm",
+    "Grover’s algorithm",
+    "AES"
+   ],
+   "body": "## Shor, 1994\n\nPeter Shor showed that a Quantum Computer could factor large numbers and solve discrete logarithms efficiently. RSA rests on the first being hard, elliptic curves on the second. A large enough machine would not weaken them. It would end them, and longer keys would only buy a little time.\n\n## Grover, 1996\n\nLov Grover found a faster way to search. Applied to a symmetric cipher, it takes the square root of the number of guesses, so a 128-bit key offers something like 64 bits of resistance on paper.\n\nOn paper is the important part. Grover’s steps must run one after another and split poorly across many machines, so a real attack on AES-128 would still be extraordinarily expensive. Moving to AES-256 removes the doubt.\n\n## What it means for you\n\n- **Replace:** RSA, Diffie-Hellman and elliptic-curve key exchange and signatures.\n- **Strengthen:** AES-128 to AES-256 where data is long-lived.\n- **Keep:** modern hash functions at sensible sizes.\n\nIf you only have the budget to worry about one, worry about Shor.",
+   "cover": {
+    "art": "key",
+    "ink": "cream",
+    "seed": 70
+   },
+   "status": "published",
+   "publishedAt": "2026-12-25T12:50:00.000Z",
+   "updatedAt": "2026-12-25T12:50:00.000Z"
+  },
+  "pqc-or-qkd": {
+   "placement": "",
+   "author": "QDayReady Desk",
+   "allowComments": true,
+   "title": "PQC or QKD? Usually the first",
+   "standfirst": "One is new mathematics in software. The other is physics over fibre. They solve different problems at very different prices.",
+   "section": "primer",
+   "kind": "Explainer",
+   "tags": [
+    "PQC",
+    "QKD",
+    "Quantum communications"
+   ],
+   "body": "**Post-quantum cryptography** swaps today’s vulnerable algorithms for new ones. It is software. It works over any network, on most devices, and can arrive in an update.\n\n**Quantum key distribution** sends keys as quantum states of light. Anyone who listens in disturbs them, and the two ends can tell. It needs special hardware, dedicated or carefully shared fibre or a satellite link, and trusted points along long routes.\n\n## Where each fits\n\nFor websites, apps, payments, email, cloud and anything mobile, PQC is the only practical answer. QKD suits a small number of fixed, high-value links, such as two data centres or a defence network, as an extra layer.\n\n## The part that gets left out\n\nQKD protects the key in transit. It does not prove who is at the other end, so it still needs authentication, which in a quantum-safe design usually means PQC anyway. Security agencies in several countries advise PQC first for that reason.\n\n>> QKD still needs to know who is at the other end.\n\n## If someone offers you “unhackable”\n\nAsk what happens at the trusted nodes, how the devices authenticate each other, and who has tested the implementation. The physics may be perfect. The box it comes in is a product like any other.",
+   "cover": {
+    "art": "wave",
+    "ink": "teal",
+    "seed": 77
+   },
+   "status": "published",
+   "publishedAt": "2026-12-25T12:49:00.000Z",
+   "updatedAt": "2026-12-25T12:49:00.000Z"
+  },
+  "the-best-clocks-ever-made": {
+   "placement": "",
+   "author": "QDayReady Desk",
+   "allowComments": true,
+   "title": "The best clocks ever made, and who needs them",
+   "standfirst": "Quantum clocks will not break anything. They may matter to your network sooner than Quantum Computers do.",
+   "section": "primer",
+   "kind": "Explainer",
+   "tags": [
+    "Quantum clocks",
+    "Sensing",
+    "Telecom"
+   ],
+   "body": "Every atom of a given kind ticks alike. Shine the right light on it and it responds at one exact frequency. Count those cycles and you have a clock with nothing in it to wear out.\n\nAtomic clocks have run satellite navigation for decades. The newer optical kind count far faster ticks, and the best would drift by about a second over the age of the universe.\n\n## Who needs it\n\n- **Telecom networks** depend on tight synchronisation between towers.\n- **Power grids** compare timing across long distances to spot faults.\n- **Trading venues** must stamp orders in a provable sequence.\n- **Navigation** is, underneath, a timing problem. A good local clock keeps you on course when satellite signals are jammed.\n\n## The resilience angle\n\nMany organisations take their time from satellites without ever having decided to. A signal that can be jammed or spoofed is a quiet single point of failure. Asking where your time comes from is a good afternoon’s work, and needs no quantum budget at all.",
+   "cover": {
+    "art": "clock",
+    "ink": "ink",
+    "seed": 84
+   },
+   "status": "published",
+   "publishedAt": "2026-12-25T12:48:00.000Z",
+   "updatedAt": "2026-12-25T12:48:00.000Z"
+  },
+  "five-questions-for-the-board": {
+   "placement": "",
+   "author": "QDayReady Desk",
+   "allowComments": true,
+   "title": "Five questions a board can ask on Monday",
+   "standfirst": "No physics needed. Each has an answer that is either ready or revealing.",
+   "section": "ready",
+   "kind": "Blog",
+   "tags": [
+    "Board",
+    "Governance"
+   ],
+   "body": "Boards do not need to understand superposition. They need to know whether somebody is in charge. These five questions do that job.\n\n1. **Which of our secrets must still be secret in 2036?** If nobody can answer, start there.\n2. **Do we have a list of where we use vulnerable cryptography, and how complete is it?** “Partial” is an honest answer. “Yes” deserves a follow-up.\n3. **Who owns this?** One name, not a committee.\n4. **Which suppliers could hold us up?** Your migration can only be as fast as your slowest critical vendor.\n5. **What are we renewing in the next two years that should be quantum-safe when it arrives?** This is the cheapest moment to act, and it passes.\n\nYou do not need all five answered in one meeting. You need them in the minutes, with a date beside each.",
+   "cover": {
+    "art": "bars",
+    "ink": "red",
+    "seed": 91
+   },
+   "status": "published",
+   "publishedAt": "2026-12-25T12:47:00.000Z",
+   "updatedAt": "2026-12-25T12:47:00.000Z"
+  },
+  "count-the-doors-first": {
+   "placement": "",
+   "author": "QDayReady Desk",
+   "allowComments": true,
+   "title": "Count the doors before you buy the locks",
+   "standfirst": "The dullest document in security is about to become the most useful.",
+   "section": "ready",
+   "kind": "Blog",
+   "tags": [
+    "Cryptographic inventory",
+    "CBOM"
+   ],
+   "body": "There is a temptation, on discovering a new risk, to buy something. It feels like progress. With post-quantum migration it is usually the wrong first move.\n\nCryptography is rarely in one place. It is in the load balancer, the payment library, the badge reader, the backup tool, the supplier’s API and a script somebody wrote in 2014. Much of it was never chosen. It came with something else.\n\nA cryptographic inventory, sometimes called a cryptographic bill of materials or CBOM, writes all that down: what, where, which algorithm, protecting which data, owned by whom.\n\nIt does not have to be perfect to be useful. Scan what faces the internet this week. Ask your ten most important vendors for theirs. Add a line to the change process so that new systems arrive already listed.\n\n>> A list that is 60 per cent complete beats a strategy that is 100 per cent slides.\n\nThen go shopping.",
+   "cover": {
+    "art": "lattice",
+    "ink": "cream",
+    "seed": 98
+   },
+   "status": "published",
+   "publishedAt": "2026-12-25T12:46:00.000Z",
+   "updatedAt": "2026-12-25T12:46:00.000Z"
+  },
+  "quantum-for-people-who-dont-do-physics": {
+   "placement": "",
+   "author": "QDayReady Desk",
+   "allowComments": true,
+   "title": "Quantum for people who don’t do physics",
+   "standfirst": "You can make good decisions about this subject without a single equation. Here is what to hold on to.",
+   "section": "primer",
+   "kind": "Blog",
+   "tags": [
+    "Learning",
+    "Basics"
+   ],
+   "body": "People tend to apologise before asking about quantum, as if there were an entrance exam. There isn’t one.\n\nYou drive without explaining combustion. You can govern, buy, teach and vote on quantum technology with four plain ideas.\n\n- **It is specialised.** Quantum Computers will be superb at a few problems and useless at most.\n- **It threatens one kind of cryptography.** The kind that lets strangers trust each other online.\n- **The fix is mostly software.** It exists, it is standardised, and it takes years to roll out.\n- **The clock depends on you.** How long you need secrets, and how slowly you change, matter as much as any laboratory’s progress.\n\nIf a speaker loses you, ask which of those four they are talking about. It is a surprisingly good filter for speakers, too.",
+   "cover": {
+    "art": "fringe",
+    "ink": "pale",
+    "seed": 105
+   },
+   "status": "published",
+   "publishedAt": "2026-12-25T12:45:00.000Z",
+   "updatedAt": "2026-12-25T12:45:00.000Z"
+  }
+ },
+ "sections": {
+  "threats": {
+   "name": "Threats",
+   "blurb": "What a Quantum Computer could break, how, and how soon.",
+   "order": 1
+  },
+  "ready": {
+   "name": "Get ready",
+   "blurb": "Inventory, planning and migration, in steps you can start this quarter.",
+   "order": 2
+  },
+  "primer": {
+   "name": "Primer",
+   "blurb": "The ideas behind the headlines, in plain language.",
+   "order": 3
+  },
+  "policy": {
+   "name": "Policy",
+   "blurb": "Standards, deadlines and regulators, with an eye on India.",
+   "order": 4
+  },
+  "ai": {
+   "name": "Quantum + AI",
+   "blurb": "Where two fast-moving fields meet, and where they don’t yet.",
+   "order": 5
+  },
+  "industry": {
+   "name": "Industry",
+   "blurb": "Pilots, products and the evidence behind them.",
+   "order": 6
+  },
+  "research": {
+   "name": "Research",
+   "blurb": "Surveys and studies, including our own.",
+   "order": 7
+  }
+ },
+ "issues": {
+  "issue-9": {
+   "vol": "9",
+   "period": "January–February 2026",
+   "lead": "Quantum-AI fusion and the coming cyber storm",
+   "summary": "Applications, the QED-C report and machine learning.",
+   "url": "https://www.qdayready.com/_files/ugd/d42c67_668bf7bb49d442f9b21f8ff59538a760.pdf",
+   "art": "wave",
+   "ink": "ink",
+   "order": 9
+  },
+  "issue-8": {
+   "vol": "8",
+   "period": "November–December 2025",
+   "lead": "Why PQC migration belongs in DPDP compliance",
+   "summary": "Data protection rules, Indian startups and new processors.",
+   "url": "",
+   "art": "key",
+   "ink": "teal",
+   "order": 8
+  },
+  "issue-7": {
+   "vol": "7",
+   "period": "October–November 2025",
+   "lead": "Why quantum use cases matter",
+   "summary": "Eight stories from finance, logistics, pharma, aerospace and retail.",
+   "url": "https://www.qdayready.com/_files/ugd/d42c67_fa1b27cf2efc48cfb923df174550e0b4.pdf",
+   "art": "circuit",
+   "ink": "cream",
+   "order": 7
+  },
+  "issue-6": {
+   "vol": "6",
+   "period": "September–October 2025",
+   "lead": "Quantum money: the debit card you cannot fake",
+   "summary": "A special edition on quantum money and finance.",
+   "url": "",
+   "art": "fringe",
+   "ink": "red",
+   "order": 6
+  },
+  "issue-5": {
+   "vol": "5",
+   "period": "August–September 2025",
+   "lead": "Harvest now, decrypt later gains traction",
+   "summary": "Data hoarding, India’s quantum startups and industry targets for 2029.",
+   "url": "",
+   "art": "orbit",
+   "ink": "ink",
+   "order": 5
+  },
+  "issue-4": {
+   "vol": "4",
+   "period": "July–August 2025",
+   "lead": "SEBI and quantum-safe cryptography",
+   "summary": "Market regulation, 6G, photonics and CERT-In guidance.",
+   "url": "",
+   "art": "lattice",
+   "ink": "teal",
+   "order": 4
+  },
+  "issue-3": {
+   "vol": "3",
+   "period": "June–July 2025",
+   "lead": "Q-Day looms",
+   "summary": "Google’s lower qubit estimate, investment and PCI DSS.",
+   "url": "",
+   "art": "clock",
+   "ink": "red",
+   "order": 3
+  },
+  "issue-2": {
+   "vol": "",
+   "period": "May–June 2025",
+   "lead": "Has the quantum era begun?",
+   "summary": "Big-tech announcements, Amaravati’s Quantum Valley and Japan’s 256-qubit machine.",
+   "url": "https://www.qdayready.com/_files/ugd/d42c67_003ffb2f68b442969642149432f680ff.pdf",
+   "art": "fridge",
+   "ink": "pale",
+   "order": 2
+  },
+  "issue-1": {
+   "vol": "",
+   "period": "March–April 2025",
+   "lead": "World Quantum Day",
+   "summary": "The first issue: hybrid systems, topological qubits and the launch of QDayReady.",
+   "url": "https://www.qdayready.com/_files/ugd/d42c67_e3f66f7abb35445bbb6818da751c32ac.pdf",
+   "art": "bloch",
+   "ink": "cream",
+   "order": 1
+  }
+ },
+ "site": {
+  "settings": {
+   "tagline": "Quantum information, ideas, insights and impact",
+   "edition": "",
+   "notice": "Preview edition: the launch articles are awaiting the editor’s review.",
+   "footer": "An awareness and knowledge platform on Quantum Computing and Q-Day, for leaders, professionals, policymakers and students.",
+   "archive": "https://www.linkedin.com/newsletters/qdayready-newsletter-7318925423516483587/",
+   "emails": [
+    "ajaysingh@becyberstrong.com",
+    "editor.qdayready@gmail.com"
+   ],
+   "policy": "Disagree with the argument, not the person. No advertising, no private information about others. Editors may decline comments that break these rules.",
+   "about": "Quantum Computing is hard to follow and easy to exaggerate. QDayReady exists to close that gap: what the technology is, what it threatens, and what to do in time.\n\nThe site is edited by Prof. Ajay Singh. It is written for people who have to make decisions about quantum risk, and for people who are simply curious. No physics is assumed.\n\n## What you’ll find here\n\n- **Threats and policy**, with sources you can check.\n- **Get ready**, with steps small enough to start.\n- **The primer**, for anyone meeting the subject for the first time.\n- **The newsletter**, published since the spring of 2025.\n- **Research**, including India’s first [Quantum Risk Readiness Survey](https://www.qdayready.com/_files/ugd/d42c67_13b80b5119b34369b60e7d78ce0eb2f0.pdf).\n\n## How we work\n\nEstimates are labelled as estimates. Company claims are described as claims. When we get something wrong, we correct it and say so. If you spot an error, please [tell us](#contact).",
+   "library": [
+    {
+     "name": "NIST post-quantum cryptography project",
+     "focus": "ML-KEM, ML-DSA and SLH-DSA",
+     "why": "The standards themselves, and what is coming next.",
+     "url": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+    },
+    {
+     "name": "NIST NCCoE migration guidance",
+     "focus": "Practical migration",
+     "why": "How to find vulnerable systems and phase the change.",
+     "url": "https://www.nccoe.nist.gov/"
+    },
+    {
+     "name": "UK National Cyber Security Centre",
+     "focus": "Timelines to 2035",
+     "why": "Target dates that make a useful benchmark.",
+     "url": "https://www.ncsc.gov.uk/"
+    },
+    {
+     "name": "Cloud Security Alliance",
+     "focus": "Enterprise readiness",
+     "why": "Home of the Q-Day clock and quantum-safe working group.",
+     "url": "https://cloudsecurityalliance.org/"
+    },
+    {
+     "name": "McKinsey on quantum security",
+     "focus": "The leadership view",
+     "why": "Frames migration as a management priority.",
+     "url": "https://www.mckinsey.com/"
+    },
+    {
+     "name": "PostQuantum",
+     "focus": "Analysis and explainers",
+     "why": "Close reading of new papers and national roadmaps.",
+     "url": "https://postquantum.com/"
+    },
+    {
+     "name": "Global Risk Institute",
+     "focus": "Quantum threat timeline",
+     "why": "A yearly survey of experts on when Q-Day may arrive.",
+     "url": "https://globalriskinstitute.org/"
+    },
+    {
+     "name": "US National Security Agency",
+     "focus": "Government guidance",
+     "why": "Recommendations and FAQs on adopting new algorithms.",
+     "url": "https://www.nsa.gov/"
+    },
+    {
+     "name": "India’s Department of Science and Technology",
+     "focus": "National roadmap",
+     "why": "The task force report on a quantum-safe ecosystem.",
+     "url": "https://dst.gov.in/quantum-safe-ecosystem-in-india"
+    }
+   ]
+  }
+ },
+ "comments": {}
+}
