@@ -1,9 +1,9 @@
 // Drawn illustrations. Each is an 800x600 SVG in one of five colour grounds, so every article has art without stock photos.
 const INKS = {
-  ink: { bg: '#0d0d4a', a: '#6f82e6', b: '#dfe6fb', c: '#ff4a2e', d: '#f3bd5b', s: '#07072e' },
-  pale: { bg: '#cfdbf8', a: '#4450c4', b: '#0d0d4a', c: '#e8381f', d: '#d98a1c', s: '#b3c3ef' },
-  cream: { bg: '#ffe3b0', a: '#c98a2b', b: '#0d0d4a', c: '#e8381f', d: '#a35f0e', s: '#f7d08a' },
-  red: { bg: '#e8381f', a: '#ff9c86', b: '#fff0e2', c: '#0d0d4a', d: '#ffd28a', s: '#c52a13' },
+  ink: { bg: '#0d1a34', a: '#4e638c', b: '#e8edf4', c: '#ff4a2e', d: '#ddbb6e', s: '#060b18' },
+  pale: { bg: '#d6dde8', a: '#2b4270', b: '#0d1a34', c: '#e8381f', d: '#c49a45', s: '#b4bed0' },
+  cream: { bg: '#ffe3b0', a: '#c98a2b', b: '#0d1a34', c: '#e8381f', d: '#a35f0e', s: '#f7d08a' },
+  red: { bg: '#e8381f', a: '#ff9c86', b: '#fff0e2', c: '#0d1a34', d: '#ffd28a', s: '#c52a13' },
   teal: { bg: '#0f5f57', a: '#58b8aa', b: '#e4f6f1', c: '#ff6a4a', d: '#f3bd5b', s: '#0a4640' }
 };
 const ARTS = {
