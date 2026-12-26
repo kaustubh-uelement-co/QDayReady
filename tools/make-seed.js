@@ -355,7 +355,7 @@ A.forEach((a, i) => { const { id, cover, ...r } = a, t = new Date(base - i * 6e4
   ['World Quantum Day', '', 'March–April 2025', 'World Quantum Day', 'The first issue: hybrid systems, topological qubits and the launch of QDayReady.', 'https://www.qdayready.com/_files/ugd/d42c67_e3f66f7abb35445bbb6818da751c32ac.pdf', 'bloch', 'cream']
 ].forEach(([, vol, period, lead, summary, url, art, ink], i) => seed.issues['issue-' + (9 - i)] = { vol: String(vol), period, lead, summary, url, art, ink, order: 9 - i });
 seed.site.settings = {
-  tagline: 'Quantum information, ideas, insights and impact', edition: '', notice: 'Preview edition: the launch articles are awaiting the editor’s review.',
+  tagline: 'Quantum information, ideas, insights and impact', edition: '', notice: '',
   footer: 'An awareness and knowledge platform on Quantum Computing and Q-Day, for leaders, professionals, policymakers and students.',
   archive: 'https://www.linkedin.com/newsletters/qdayready-newsletter-7318925423516483587/', emails: ['ajaysingh@becyberstrong.com', 'editor.qdayready@gmail.com'],
   policy: 'Disagree with the argument, not the person. No advertising, no private information about others. Editors may decline comments that break these rules.',

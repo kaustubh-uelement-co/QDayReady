@@ -55,6 +55,7 @@ const Store = {
     try { saved = JSON.parse(localStorage.getItem(DEMO_KEY) || 'null'); } catch { saved = null; }
     if (saved && saved.articles && Object.keys(saved.articles).length) {
       for (const c of [...PUBLIC, ...PRIVATE]) { D[c] = saved[c] || {}; this.loaded[c] = true; }
+      if (D.site?.settings?.notice === 'Preview edition: the launch articles are awaiting the editor’s review.') { D.site.settings.notice = ''; demoSave(); }
     } else {
       try {
         const s = await (await fetch('/seed.json')).json();
