@@ -73,11 +73,19 @@ ${a.allowComments === false ? '<p class="msg">Comments are closed on this story.
 const opening = () => '<div class="wrap opening"><p>Opening the latest edition…</p></div>';
 const empty = (h, p) => `<section class="wrap page-head" style="min-height:50vh"><h1>${h}</h1><p>${p}</p></section>`;
 
+const currentTheme = () => { const t = document.documentElement.dataset.theme; return t === 'light' || t === 'dark' ? t : matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light'; };
+const themeBtn = (cls = '') => {
+  const dark = currentTheme() === 'dark', label = dark ? 'Light' : 'Dark', aria = dark ? 'Switch to light mode' : 'Switch to dark mode';
+  const icon = dark
+    ? '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>'
+    : '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+  return `<button type="button" class="theme-btn ${cls}" data-act="theme" aria-label="${aria}" title="${aria}">${icon}<span>${label}</span></button>`;
+};
 function chrome(route) {
   const c = conf(); $('.mast').classList.toggle('slim', route !== 'home');
   $('#notice').hidden = !c.notice; $('#notice').textContent = c.notice || '';
   $('#edition').textContent = c.edition || day(now()); if (c.tagline) $('#tagline').textContent = c.tagline;
-  $('#acct').innerHTML = `<a href="#search">Search</a><a href="#join">${D.mine.profile?.name || Store.account ? 'My account' : 'Join'}</a>${Store.canEdit ? '<a href="#c-overview">Console</a>' : ''}${Store.mode === 'server' && Store.account ? '<button data-act="signout">Sign out</button>' : ''}`;
+  $('#acct').innerHTML = `<a href="#search">Search</a><a href="#join">${D.mine.profile?.name || Store.account ? 'My account' : 'Join'}</a>${Store.canEdit ? '<a href="#c-overview">Console</a>' : ''}${Store.mode === 'server' && Store.account ? '<button data-act="signout">Sign out</button>' : ''}${themeBtn()}`;
   const links = [['home', 'Front page'], ...secs().map(s => ['s-' + s.id, s.name]), ['blog', 'Blog'], ['issues', 'Newsletter'], ['library', 'Library']];
   $('#nav').innerHTML = links.map(([h, n]) => `<a href="#${esc(h)}" ${route === h ? 'aria-current="page"' : ''}>${esc(n)}</a>`).join('');
   $('#foot').innerHTML = `<div class="wrap"><div class="g"><div><div class="big">QDayReady</div><p style="max-width:26em;margin:12px 0 0">${esc(c.footer || '')}</p></div><div><h2>Read</h2><a href="#latest">All stories</a><a href="#blog">Blog</a><a href="#issues">Newsletter</a><a href="#report">Survey report</a><a href="#library">Library</a></div><div><h2>Take part</h2><a href="#join">Membership</a><a href="#feedback">Feedback</a><a href="#contact">Contact</a><a href="#saved">Reading list</a></div><div><h2>QDayReady</h2><a href="#about">About</a>${safeUrl(c.archive || '') ? `<a href="${esc(c.archive)}">LinkedIn newsletter</a>` : ''}${Store.canEdit ? '<a href="#c-overview">Nexus Console</a>' : ''}</div></div><div class="end"><span>© ${new Date().getFullYear()} QDayReady</span><a href="https://nexus.uelement.co/" target="_blank" rel="noopener">Built on UElement Nexus</a></div></div>`;

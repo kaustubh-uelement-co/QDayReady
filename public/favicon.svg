@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="QDayReady">
+  <rect width="64" height="64" rx="12" fill="#0d0d4a"/>
+  <circle cx="30" cy="31" r="16" fill="none" stroke="#eceefb" stroke-width="5.5"/>
+  <path d="M35 37l10 10" stroke="#eceefb" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="46" cy="18" r="6" fill="#e8381f"/>
+</svg>

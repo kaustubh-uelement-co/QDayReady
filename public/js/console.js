@@ -91,5 +91,5 @@ ${id !== 'new' ? `<div class="tb">${isLive ? '<button type="button" data-act="co
 function drawConsole(route) {
   const [, v, ...r] = route.split('-'), id = r.join('-'), cur = v === 'edit' ? 'articles' : v;
   if (!Store.canEdit) return `<div></div><div class="cmain">${head('Editors only', '<a class="btn alt" href="#home">Back to the magazine</a>')}<p>${Store.mode === 'server' ? '<a href="#join">Sign in</a> with an editor account to open the console.' : 'The owner can invite you as an Editor from the Share menu.'}</p></div>`;
-  return `<nav class="cside" aria-label="Console"><div class="logo">Nexus Console</div><div class="sub">QDayReady</div>${MENU.map(([h, n, f]) => { const c = f?.(); return `<a href="#c-${h}" ${cur === h ? 'aria-current="page"' : ''}>${n}${c ? `<b>${c}</b>` : ''}</a>`; }).join('')}<div class="end"><a href="#home">View the magazine</a></div></nav><div class="cmain">${(CV[v] || CV.overview)(id)}</div>`;
+  return `<nav class="cside" aria-label="Console"><div class="logo">Nexus Console</div><div class="sub">QDayReady</div>${MENU.map(([h, n, f]) => { const c = f?.(); return `<a href="#c-${h}" ${cur === h ? 'aria-current="page"' : ''}>${n}${c ? `<b>${c}</b>` : ''}</a>`; }).join('')}<div class="end">${themeBtn('ctheme')}<a href="#home">View the magazine</a></div></nav><div class="cmain">${(CV[v] || CV.overview)(id)}</div>`;
 }

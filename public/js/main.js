@@ -69,6 +69,13 @@ const exportCsv = (name, rows) => Store.save(name + '.csv', csv(rows));
 
 const A = {
   slide(el) { const s = el.closest('section').querySelector('.strip'); s.scrollBy({ left: el.dataset.d * s.clientWidth * .8, behavior: 'smooth' }); },
+  theme() {
+    const next = currentTheme() === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    mem.set('theme', next);
+    const html = themeBtn(), cHtml = themeBtn('ctheme');
+    $$('.theme-btn').forEach(b => { b.outerHTML = b.classList.contains('ctheme') ? cHtml : html; });
+  },
   save(el) { const l = mem.get('saved', []), i = l.indexOf(el.dataset.id); i < 0 ? l.unshift(el.dataset.id) : l.splice(i, 1); mem.set('saved', l); el.textContent = i < 0 ? 'Saved. Remove?' : 'Save for later'; },
   async copylink(el) { const u = Store.mode === 'server' ? location.origin + '/read/' + el.dataset.id : location.href.split('#')[0] + '#a-' + el.dataset.id; await navigator.clipboard.writeText(u); toast('Link copied.'); },
   async copy(el) { await navigator.clipboard.writeText(el.dataset.v); toast('Copied.'); },
